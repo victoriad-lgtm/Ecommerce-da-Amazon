@@ -1,0 +1,85 @@
+body {
+    background-color: #eaeded;
+    font-family: Arial, sans-serif;
+}
+
+.cabecalho {
+    background-color: #131921;
+    color: white;
+    padding: 10px;
+}
+
+.logo-texto {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.barra-pesquisa {
+    width: 50%;
+}
+
+.menu-amazon {
+    background-color: #232f3e;
+    padding: 8px;
+}
+
+.menu-amazon a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.card-produto {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.preco {
+    color: #B12704;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn-amazon {
+    background-color: #f0c14b;
+    border-color: #a88734;
+    color: #111;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-comprar {
+    background-color: #ffa41c;
+    border-color: #ff8f00;
+    color: #111;
+}
+
+.rodape {
+    background-color: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.caixa-login {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 50px auto;
+}
+
+.opcao-pagamento {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
